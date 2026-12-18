@@ -37,7 +37,7 @@ Per participant it's 2 per dimension, so the per-clip estimates come from poolin
 | `util.js` | pair scheduling (no same-speaker pairs, no repeats in a block, first/second balanced) and Elo |
 | `tools/build_manifest.py` | stimulus CSV → `manifest.json` |
 | `tools/make_placeholder_stimuli.py` | tone placeholders + headphone-check files |
-| `stimuli/placeholder/` | 80 fake clips (20 speakers × 4) so everything runs now |
+| `stimuli/placeholder/` | 80 fake clips (40 speakers × early/late) so everything runs now |
 | `stimuli/check/` | Woods et al. (2017) headphone screen |
 
 ## Run locally
