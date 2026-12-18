@@ -1,0 +1,5 @@
+# Real stimuli (bodycam audio + transcripts) never go in this public repo.
+stimuli/real/
+*.local.*
+.DS_Store
+__pycache__/

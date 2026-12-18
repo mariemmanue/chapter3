@@ -1,0 +1,676 @@
+{
+ "clips": [
+  {
+   "clip_id": "S01_c1",
+   "speaker_id": "S01",
+   "file": "audio/S01_c1.wav",
+   "transcript": "[placeholder transcript S01_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S01_c2",
+   "speaker_id": "S01",
+   "file": "audio/S01_c2.wav",
+   "transcript": "[placeholder transcript S01_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S01_c3",
+   "speaker_id": "S01",
+   "file": "audio/S01_c3.wav",
+   "transcript": "[placeholder transcript S01_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S01_c4",
+   "speaker_id": "S01",
+   "file": "audio/S01_c4.wav",
+   "transcript": "[placeholder transcript S01_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S02_c1",
+   "speaker_id": "S02",
+   "file": "audio/S02_c1.wav",
+   "transcript": "[placeholder transcript S02_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S02_c2",
+   "speaker_id": "S02",
+   "file": "audio/S02_c2.wav",
+   "transcript": "[placeholder transcript S02_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S02_c3",
+   "speaker_id": "S02",
+   "file": "audio/S02_c3.wav",
+   "transcript": "[placeholder transcript S02_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S02_c4",
+   "speaker_id": "S02",
+   "file": "audio/S02_c4.wav",
+   "transcript": "[placeholder transcript S02_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S03_c1",
+   "speaker_id": "S03",
+   "file": "audio/S03_c1.wav",
+   "transcript": "[placeholder transcript S03_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S03_c2",
+   "speaker_id": "S03",
+   "file": "audio/S03_c2.wav",
+   "transcript": "[placeholder transcript S03_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S03_c3",
+   "speaker_id": "S03",
+   "file": "audio/S03_c3.wav",
+   "transcript": "[placeholder transcript S03_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S03_c4",
+   "speaker_id": "S03",
+   "file": "audio/S03_c4.wav",
+   "transcript": "[placeholder transcript S03_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S04_c1",
+   "speaker_id": "S04",
+   "file": "audio/S04_c1.wav",
+   "transcript": "[placeholder transcript S04_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S04_c2",
+   "speaker_id": "S04",
+   "file": "audio/S04_c2.wav",
+   "transcript": "[placeholder transcript S04_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S04_c3",
+   "speaker_id": "S04",
+   "file": "audio/S04_c3.wav",
+   "transcript": "[placeholder transcript S04_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S04_c4",
+   "speaker_id": "S04",
+   "file": "audio/S04_c4.wav",
+   "transcript": "[placeholder transcript S04_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S05_c1",
+   "speaker_id": "S05",
+   "file": "audio/S05_c1.wav",
+   "transcript": "[placeholder transcript S05_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S05_c2",
+   "speaker_id": "S05",
+   "file": "audio/S05_c2.wav",
+   "transcript": "[placeholder transcript S05_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S05_c3",
+   "speaker_id": "S05",
+   "file": "audio/S05_c3.wav",
+   "transcript": "[placeholder transcript S05_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S05_c4",
+   "speaker_id": "S05",
+   "file": "audio/S05_c4.wav",
+   "transcript": "[placeholder transcript S05_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S06_c1",
+   "speaker_id": "S06",
+   "file": "audio/S06_c1.wav",
+   "transcript": "[placeholder transcript S06_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S06_c2",
+   "speaker_id": "S06",
+   "file": "audio/S06_c2.wav",
+   "transcript": "[placeholder transcript S06_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S06_c3",
+   "speaker_id": "S06",
+   "file": "audio/S06_c3.wav",
+   "transcript": "[placeholder transcript S06_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S06_c4",
+   "speaker_id": "S06",
+   "file": "audio/S06_c4.wav",
+   "transcript": "[placeholder transcript S06_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S07_c1",
+   "speaker_id": "S07",
+   "file": "audio/S07_c1.wav",
+   "transcript": "[placeholder transcript S07_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S07_c2",
+   "speaker_id": "S07",
+   "file": "audio/S07_c2.wav",
+   "transcript": "[placeholder transcript S07_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S07_c3",
+   "speaker_id": "S07",
+   "file": "audio/S07_c3.wav",
+   "transcript": "[placeholder transcript S07_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S07_c4",
+   "speaker_id": "S07",
+   "file": "audio/S07_c4.wav",
+   "transcript": "[placeholder transcript S07_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S08_c1",
+   "speaker_id": "S08",
+   "file": "audio/S08_c1.wav",
+   "transcript": "[placeholder transcript S08_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S08_c2",
+   "speaker_id": "S08",
+   "file": "audio/S08_c2.wav",
+   "transcript": "[placeholder transcript S08_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S08_c3",
+   "speaker_id": "S08",
+   "file": "audio/S08_c3.wav",
+   "transcript": "[placeholder transcript S08_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S08_c4",
+   "speaker_id": "S08",
+   "file": "audio/S08_c4.wav",
+   "transcript": "[placeholder transcript S08_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S09_c1",
+   "speaker_id": "S09",
+   "file": "audio/S09_c1.wav",
+   "transcript": "[placeholder transcript S09_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S09_c2",
+   "speaker_id": "S09",
+   "file": "audio/S09_c2.wav",
+   "transcript": "[placeholder transcript S09_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S09_c3",
+   "speaker_id": "S09",
+   "file": "audio/S09_c3.wav",
+   "transcript": "[placeholder transcript S09_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S09_c4",
+   "speaker_id": "S09",
+   "file": "audio/S09_c4.wav",
+   "transcript": "[placeholder transcript S09_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S10_c1",
+   "speaker_id": "S10",
+   "file": "audio/S10_c1.wav",
+   "transcript": "[placeholder transcript S10_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S10_c2",
+   "speaker_id": "S10",
+   "file": "audio/S10_c2.wav",
+   "transcript": "[placeholder transcript S10_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S10_c3",
+   "speaker_id": "S10",
+   "file": "audio/S10_c3.wav",
+   "transcript": "[placeholder transcript S10_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S10_c4",
+   "speaker_id": "S10",
+   "file": "audio/S10_c4.wav",
+   "transcript": "[placeholder transcript S10_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S11_c1",
+   "speaker_id": "S11",
+   "file": "audio/S11_c1.wav",
+   "transcript": "[placeholder transcript S11_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S11_c2",
+   "speaker_id": "S11",
+   "file": "audio/S11_c2.wav",
+   "transcript": "[placeholder transcript S11_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S11_c3",
+   "speaker_id": "S11",
+   "file": "audio/S11_c3.wav",
+   "transcript": "[placeholder transcript S11_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S11_c4",
+   "speaker_id": "S11",
+   "file": "audio/S11_c4.wav",
+   "transcript": "[placeholder transcript S11_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S12_c1",
+   "speaker_id": "S12",
+   "file": "audio/S12_c1.wav",
+   "transcript": "[placeholder transcript S12_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S12_c2",
+   "speaker_id": "S12",
+   "file": "audio/S12_c2.wav",
+   "transcript": "[placeholder transcript S12_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S12_c3",
+   "speaker_id": "S12",
+   "file": "audio/S12_c3.wav",
+   "transcript": "[placeholder transcript S12_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S12_c4",
+   "speaker_id": "S12",
+   "file": "audio/S12_c4.wav",
+   "transcript": "[placeholder transcript S12_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S13_c1",
+   "speaker_id": "S13",
+   "file": "audio/S13_c1.wav",
+   "transcript": "[placeholder transcript S13_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S13_c2",
+   "speaker_id": "S13",
+   "file": "audio/S13_c2.wav",
+   "transcript": "[placeholder transcript S13_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S13_c3",
+   "speaker_id": "S13",
+   "file": "audio/S13_c3.wav",
+   "transcript": "[placeholder transcript S13_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S13_c4",
+   "speaker_id": "S13",
+   "file": "audio/S13_c4.wav",
+   "transcript": "[placeholder transcript S13_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S14_c1",
+   "speaker_id": "S14",
+   "file": "audio/S14_c1.wav",
+   "transcript": "[placeholder transcript S14_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S14_c2",
+   "speaker_id": "S14",
+   "file": "audio/S14_c2.wav",
+   "transcript": "[placeholder transcript S14_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S14_c3",
+   "speaker_id": "S14",
+   "file": "audio/S14_c3.wav",
+   "transcript": "[placeholder transcript S14_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S14_c4",
+   "speaker_id": "S14",
+   "file": "audio/S14_c4.wav",
+   "transcript": "[placeholder transcript S14_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S15_c1",
+   "speaker_id": "S15",
+   "file": "audio/S15_c1.wav",
+   "transcript": "[placeholder transcript S15_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S15_c2",
+   "speaker_id": "S15",
+   "file": "audio/S15_c2.wav",
+   "transcript": "[placeholder transcript S15_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S15_c3",
+   "speaker_id": "S15",
+   "file": "audio/S15_c3.wav",
+   "transcript": "[placeholder transcript S15_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S15_c4",
+   "speaker_id": "S15",
+   "file": "audio/S15_c4.wav",
+   "transcript": "[placeholder transcript S15_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S16_c1",
+   "speaker_id": "S16",
+   "file": "audio/S16_c1.wav",
+   "transcript": "[placeholder transcript S16_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S16_c2",
+   "speaker_id": "S16",
+   "file": "audio/S16_c2.wav",
+   "transcript": "[placeholder transcript S16_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S16_c3",
+   "speaker_id": "S16",
+   "file": "audio/S16_c3.wav",
+   "transcript": "[placeholder transcript S16_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S16_c4",
+   "speaker_id": "S16",
+   "file": "audio/S16_c4.wav",
+   "transcript": "[placeholder transcript S16_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S17_c1",
+   "speaker_id": "S17",
+   "file": "audio/S17_c1.wav",
+   "transcript": "[placeholder transcript S17_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S17_c2",
+   "speaker_id": "S17",
+   "file": "audio/S17_c2.wav",
+   "transcript": "[placeholder transcript S17_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S17_c3",
+   "speaker_id": "S17",
+   "file": "audio/S17_c3.wav",
+   "transcript": "[placeholder transcript S17_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S17_c4",
+   "speaker_id": "S17",
+   "file": "audio/S17_c4.wav",
+   "transcript": "[placeholder transcript S17_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S18_c1",
+   "speaker_id": "S18",
+   "file": "audio/S18_c1.wav",
+   "transcript": "[placeholder transcript S18_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S18_c2",
+   "speaker_id": "S18",
+   "file": "audio/S18_c2.wav",
+   "transcript": "[placeholder transcript S18_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S18_c3",
+   "speaker_id": "S18",
+   "file": "audio/S18_c3.wav",
+   "transcript": "[placeholder transcript S18_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S18_c4",
+   "speaker_id": "S18",
+   "file": "audio/S18_c4.wav",
+   "transcript": "[placeholder transcript S18_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S19_c1",
+   "speaker_id": "S19",
+   "file": "audio/S19_c1.wav",
+   "transcript": "[placeholder transcript S19_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S19_c2",
+   "speaker_id": "S19",
+   "file": "audio/S19_c2.wav",
+   "transcript": "[placeholder transcript S19_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S19_c3",
+   "speaker_id": "S19",
+   "file": "audio/S19_c3.wav",
+   "transcript": "[placeholder transcript S19_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S19_c4",
+   "speaker_id": "S19",
+   "file": "audio/S19_c4.wav",
+   "transcript": "[placeholder transcript S19_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S20_c1",
+   "speaker_id": "S20",
+   "file": "audio/S20_c1.wav",
+   "transcript": "[placeholder transcript S20_c1]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S20_c2",
+   "speaker_id": "S20",
+   "file": "audio/S20_c2.wav",
+   "transcript": "[placeholder transcript S20_c2]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S20_c3",
+   "speaker_id": "S20",
+   "file": "audio/S20_c3.wav",
+   "transcript": "[placeholder transcript S20_c3]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "S20_c4",
+   "speaker_id": "S20",
+   "file": "audio/S20_c4.wav",
+   "transcript": "[placeholder transcript S20_c4]",
+   "practice": false,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "P1_c1",
+   "speaker_id": "P1",
+   "file": "audio/P1_c1.wav",
+   "transcript": "[practice transcript P1_c1]",
+   "practice": true,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "P1_c2",
+   "speaker_id": "P1",
+   "file": "audio/P1_c2.wav",
+   "transcript": "[practice transcript P1_c2]",
+   "practice": true,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "P2_c1",
+   "speaker_id": "P2",
+   "file": "audio/P2_c1.wav",
+   "transcript": "[practice transcript P2_c1]",
+   "practice": true,
+   "duration_ms": 500
+  },
+  {
+   "clip_id": "P2_c2",
+   "speaker_id": "P2",
+   "file": "audio/P2_c2.wav",
+   "transcript": "[practice transcript P2_c2]",
+   "practice": true,
+   "duration_ms": 500
+  }
+ ]
+}
