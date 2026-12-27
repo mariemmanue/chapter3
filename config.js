@@ -18,20 +18,37 @@ const CONFIG = {
   // balanced); with no parameter it is assigned at random.
   MODALITIES: ["audio", "text"],
 
-  // One block per dimension; block order is shuffled per participant.
+  // One block per trait; trait order is shuffled per participant.
   // `word` is what's shown on screen; `name` is what's saved.
   DIMENSIONS: [
     { name: "standard",     word: "STANDARD" },
     { name: "cooperative",  word: "COOPERATIVE" },
     { name: "respectful",   word: "RESPECTFUL" },
     { name: "professional", word: "PROFESSIONAL" },
+    { name: "suspicious",   word: "SUSPICIOUS" },
+    { name: "threatening",  word: "THREATENING" },
   ],
+  // null = every participant does every trait (6 blocks + outcome = ~50 min).
+  // A number k = each participant gets a random k traits (k=3 -> ~30 min);
+  // with enough participants every trait still gets full coverage.
+  TRAITS_PER_PARTICIPANT: null,
+
+  // Outcome block: same pairwise task, asking about the stop instead of the
+  // speaker. Always LAST, so mentioning police doesn't colour the traits.
+  // Set to null to drop it.
+  OUTCOME_BLOCK: {
+    name: "outcome_searched",
+    word: "SEARCHED",
+    intro: `These recordings come from traffic stops by police officers.
+            In this last part, decide which driver you think was <b>searched</b> by the officer.`,
+    question: "Which driver do you think was <b>searched</b>?",
+  },
 
   // Each "round" pairs every clip exactly once (80 clips -> 40 pairs).
   // Clips are full utterances (~2-5 s), so an audio trial is ~8 s.
-  // 1 round x 4 blocks = 160 pairs (+8 checks +4 practice = 172 trials, ~23 min
-  // of task); each clip is judged 4 times (once per dimension).
-  // 2 rounds = 332 trials, ~45 min: too long. No same-speaker pairs; no
+  // Each block (trait or outcome) = 40 pairs + 2 checks, about 5.5 min.
+  // All 6 traits + outcome = 7 blocks = 298 trials, ~40 min of task.
+  // 2 rounds per block would double that: too long. No same-speaker pairs; no
   // pair repeats in a block.
   ROUNDS_PER_BLOCK: 1,
   CATCH_PER_BLOCK: 2,      // "press J now" attention checks per block
@@ -61,7 +78,7 @@ const CONFIG = {
 
   // ---- Text ---------------------------------------------------------------
   STUDY_TITLE: "Speech Perception Study",
-  EST_MINUTES: 35,
+  EST_MINUTES: 50,   // ~30 if TRAITS_PER_PARTICIPANT is 3
   PAY_TEXT: "the rate posted on Prolific",
 
   // TODO: paste the consent text from YOUR approved IRB protocol.

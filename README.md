@@ -1,32 +1,35 @@
 # Chapter 3: speech perception study (pairwise judgments)
 
 jsPsych 7 experiment, hosted on GitHub Pages, recruited through Proliferate → Prolific.
-Participants hear (audio condition) or read (text condition) two very short speech clips and
-choose which speaker sounds more STANDARD / COOPERATIVE / RESPECTFUL / PROFESSIONAL
-(one block per dimension). Raw pair outcomes are saved for Elo / Bradley–Terry fitting offline.
+Participants hear (audio condition) or read (text condition) two utterances from police body-camera
+stops and choose between them:
+
+- **Trait blocks**, shuffled order, one per trait: "Which speaker sounded more STANDARD /
+  COOPERATIVE / RESPECTFUL / PROFESSIONAL / SUSPICIOUS / THREATENING?"
+- **Outcome block**, always last: "These recordings come from traffic stops… Which driver do you
+  think was **searched**?" It's last because it's the first mention of police.
+
+Raw pair outcomes are saved for Elo / Bradley–Terry fitting offline.
 
 ## How many trials, and why
-Clips are full sentences / utterances (about 2–5 s), not 500 ms snippets, so the text condition
-has real morphosyntax to read. That makes each trial longer, so the count comes down.
+Clips are full utterances (about 2–6 s), so the text condition has real morphosyntax to read.
 
-One "round" uses every clip exactly once: 80 clips (40 speakers × early/late) = 40 pairs.
+One block uses every clip exactly once: 80 clips (40 speakers × early/late) = 40 pairs, plus 2 attention checks.
 
-Current setting (`ROUNDS_PER_BLOCK: 1` in `config.js`):
+| setting | blocks | trials (incl. 4 practice) | task time | total |
+|---|---|---|---|---|
+| all 6 traits + outcome (`TRAITS_PER_PARTICIPANT: null`, current) | 7 | 298 | ~40 min | **~50 min** |
+| 3 random traits + outcome (`TRAITS_PER_PARTICIPANT: 3`) | 4 | 172 | ~23 min | ~30 min |
 
-| | per block | total |
-|---|---|---|
-| real pairs | 40 | 160 |
-| attention checks | 2 | 8 |
-| practice | | 4 |
-| **trials** | | **172** |
-| times each clip is judged | 1 | 4 (once per dimension) |
+An audio trial is about 8 s (0.4 s fixation + ~3 s clip + 0.25 s gap + ~3 s clip + ~1.5 s to answer).
+Text trials show both transcripts for 1.5 s + 0.25 s per word (`TEXT_MS_BASE`, `TEXT_MS_PER_WORD`).
 
-Timing: an audio trial is about 8 s (0.4 s fixation + ~3 s clip + 0.25 s gap + ~3 s clip + ~1.5 s to answer).
-That's ~23 min of task, ~35 min in all. Text trials show both transcripts for 1.5 s + 0.25 s per word
-(`TEXT_MS_BASE`, `TEXT_MS_PER_WORD`). `ROUNDS_PER_BLOCK: 2` is 332 trials, about 45 min of task: too long.
+The original plan said under 40 minutes. All 6 traits plus outcome goes past that. With 3 traits per
+participant, every trait still gets full coverage across participants, at about 2× the participants
+per trait. The outcome block is in both settings.
 
-Each participant judges each clip only 4 times, so the per-clip scores (Elo / Bradley–Terry) come from
-pooling across participants. Simulate reliability before fixing N.
+Which clip plays first is balanced over the session (each clip within 1 of half).
+Per-clip scores come from pooling across participants. Simulate reliability before fixing N.
 
 Keep the clips roughly matched in duration. Chapter 2's search effect depends on how stop length is
 controlled; equal-length clips remove length by design.

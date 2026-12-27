@@ -51,7 +51,15 @@ function makeBlockPairs(clips, rounds) {
    edges: every time a walk passes through a clip it enters once (second) and
    leaves once (first). When every clip appears an even number of times, each
    clip ends up first exactly as often as second. */
-function balanceOrder(pairs) {
+function balanceOrder(realPairs) {
+  // A clip seen an odd number of times can't be exactly balanced. Pair the
+  // odd ones up with virtual edges so every count is even, orient, then drop
+  // the virtual edges: every clip ends up within 1 of balanced.
+  const deg = {};
+  realPairs.forEach(([a, b]) => { deg[a.clip_id] = (deg[a.clip_id] || 0) + 1; deg[b.clip_id] = (deg[b.clip_id] || 0) + 1; });
+  const odd = Object.keys(deg).filter((id) => deg[id] % 2);
+  const pairs = realPairs.slice();
+  for (let i = 0; i + 1 < odd.length; i += 2) pairs.push([{ clip_id: odd[i] }, { clip_id: odd[i + 1] }]);
   const adj = {};
   pairs.forEach(([a, b], i) => {
     (adj[a.clip_id] ||= []).push(i);
@@ -72,7 +80,7 @@ function balanceOrder(pairs) {
       e = adj[node].find((j) => !done[j]);
     }
   }
-  return out;
+  return out.slice(0, realPairs.length);
 }
 
 /* Insert n catch trials at random positions (not first). */

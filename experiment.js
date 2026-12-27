@@ -5,7 +5,7 @@
      debug=1                  ignore ACCEPTING, show the data table at the end instead of submitting
      simulate=1               run jsPsych's simulator (no audio, no clicks) and print the data
 */
-const EXP_VERSION = "0.2.0"; // keep in sync with the ?v= in index.html (cache-busting)
+const EXP_VERSION = "0.3.0"; // keep in sync with the ?v= in index.html (cache-busting)
 const URLP = new URLSearchParams(window.location.search);
 const DEBUG = URLP.has("debug");
 const SIMULATE = URLP.has("simulate");
@@ -41,7 +41,8 @@ async function main() {
     ? URLP.get("modality")
     : C.MODALITIES[Math.floor(Math.random() * C.MODALITIES.length)];
   const AUDIO = modality === "audio";
-  const dims = shuffle(C.DIMENSIONS);
+  const traits = shuffle(C.DIMENSIONS).slice(0, C.TRAITS_PER_PARTICIPANT || C.DIMENSIONS.length);
+  const dims = C.OUTCOME_BLOCK ? [...traits, C.OUTCOME_BLOCK] : traits;   // outcome always last
 
   // ---------- schedule (built up front so it's saved and reproducible) ----------
   // Balance first/second over the whole session: each clip appears
@@ -64,7 +65,7 @@ async function main() {
   const totalPairs = practice.length + blocks.reduce((s, b) => s + b.trials.length, 0);
 
   // ---------- state ----------
-  const elo = Object.fromEntries(C.DIMENSIONS.map((d) => [d.name, {}]));
+  const elo = Object.fromEntries(dims.map((d) => [d.name, {}]));
   let donePairs = 0;
   let postClips = [];
 
@@ -192,10 +193,11 @@ async function main() {
   });
 
   // ---------- trial builders ----------
-  function questionHTML(word, t) {
+  function questionHTML(dim, t) {
     if (t.is_catch) return `<p class="q">Attention check: press <kbd>${t.catch_key.toUpperCase()}</kbd> now.</p>`;
     const [l1, l2] = AUDIO ? ["first", "second"] : ["left", "right"];
-    return `<p class="q">Which speaker ${AUDIO ? "sounded" : "sounds"} more <b>${word}</b>?</p>
+    const q = dim.question || `Which speaker ${AUDIO ? "sounded" : "sounds"} more <b>${dim.word}</b>?`;
+    return `<p class="q">${q}</p>
       <div class="keys"><span><kbd>${KEY1.toUpperCase()}</kbd> ${l1}</span><span><kbd>${KEY2.toUpperCase()}</kbd> ${l2}</span></div>`;
   }
 
@@ -254,7 +256,7 @@ async function main() {
         stimulus: `<div class="pair">
             <div class="card"><span class="slot">1</span><p>${t.first.transcript}</p></div>
             <div class="card"><span class="slot">2</span><p>${t.second.transcript}</p></div>
-          </div>${questionHTML(dim.word, t)}`,
+          </div>${questionHTML(dim, t)}`,
         choices: C.KEYS,
         trial_duration: C.TEXT_MS_BASE + C.TEXT_MS_PER_WORD *
           (t.first.transcript.split(/\s+/).length + t.second.transcript.split(/\s+/).length),
@@ -278,7 +280,7 @@ async function main() {
       play(t.second, 2),
       {
         type: jsPsychHtmlKeyboardResponse,
-        stimulus: questionHTML(dim.word, t),
+        stimulus: questionHTML(dim, t),
         choices: C.KEYS,
         trial_duration: C.RESPONSE_WINDOW_MS,
         data,
@@ -297,7 +299,7 @@ async function main() {
     timeline.push({
       type: jsPsychHtmlKeyboardResponse,
       stimulus: `<div class="text"><p>${bi === 0 ? "Practice is over. " : ""}Part ${bi + 1} of ${blocks.length}.</p>
-        <p>In this part, decide which speaker ${AUDIO ? "sounded" : "sounds"} more <b>${b.dim.word}</b>.</p>
+        <p>${b.dim.intro || `In this part, decide which speaker ${AUDIO ? "sounded" : "sounds"} more <b>${b.dim.word}</b>.`}</p>
         <p>Press the space bar to begin.</p></div>`,
       choices: [" "],
       data: { task: "block_intro", block: bi, dimension: b.dim.name },
@@ -318,7 +320,11 @@ async function main() {
   timeline.push({
     type: jsPsychCallFunction,
     func: () => {
-      const ranked = rankClips(elo, C.POST_RANK_DIMENSION, mainClips.map((c) => c.clip_id));
+      // Rank on this participant's traits only (never the outcome block). If they
+      // didn't get POST_RANK_DIMENSION, fall back to the mean over their traits.
+      const traitElo = Object.fromEntries(traits.map((d) => [d.name, elo[d.name]]));
+      const rankDim = traitElo[C.POST_RANK_DIMENSION] ? C.POST_RANK_DIMENSION : "mean";
+      const ranked = rankClips(traitElo, rankDim, mainClips.map((c) => c.clip_id));
       const top = ranked.slice(0, C.POST_N_EACH);
       const bottom = ranked.slice(-C.POST_N_EACH);
       postClips = shuffle([...top.map((id) => ({ id, rank_group: "top" })), ...bottom.map((id) => ({ id, rank_group: "bottom" }))]);
