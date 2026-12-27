@@ -28,9 +28,12 @@ const CONFIG = {
   ],
 
   // Each "round" pairs every clip exactly once (80 clips -> 40 pairs).
-  // 2 rounds x 4 blocks = 320 pairs; each clip is judged 8 times in all
-  // (twice per dimension). No same-speaker pairs; no pair repeats in a block.
-  ROUNDS_PER_BLOCK: 2,
+  // Clips are full utterances (~2-5 s), so an audio trial is ~8 s.
+  // 1 round x 4 blocks = 160 pairs (+8 checks +4 practice = 172 trials, ~23 min
+  // of task); each clip is judged 4 times (once per dimension).
+  // 2 rounds = 332 trials, ~45 min: too long. No same-speaker pairs; no
+  // pair repeats in a block.
+  ROUNDS_PER_BLOCK: 1,
   CATCH_PER_BLOCK: 2,      // "press J now" attention checks per block
   N_PRACTICE: 4,
 
@@ -38,7 +41,10 @@ const CONFIG = {
   FIXATION_MS: 400,
   ISI_MS: 250,             // gap between the two clips (audio)
   RESPONSE_WINDOW_MS: 2500, // after the second clip ends (audio)
-  TEXT_RESPONSE_MS: 4000,   // both transcripts on screen (text)
+  // Text: both transcripts stay on screen for base + per-word time
+  // (two 10-word utterances -> 1500 + 20*250 = 6.5 s).
+  TEXT_MS_BASE: 1500,
+  TEXT_MS_PER_WORD: 250,
   TOO_SLOW_MS: 700,
   KEYS: ["f", "j"],         // f = first/left, j = second/right
 
@@ -55,7 +61,7 @@ const CONFIG = {
 
   // ---- Text ---------------------------------------------------------------
   STUDY_TITLE: "Speech Perception Study",
-  EST_MINUTES: 30,
+  EST_MINUTES: 35,
   PAY_TEXT: "the rate posted on Prolific",
 
   // TODO: paste the consent text from YOUR approved IRB protocol.

@@ -4,721 +4,721 @@
    "clip_id": "S01_early",
    "speaker_id": "S01",
    "file": "audio/S01_early.wav",
-   "transcript": "[placeholder transcript S01_early]",
+   "transcript": "placeholder utterance for S01_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2075
   },
   {
    "clip_id": "S01_late",
    "speaker_id": "S01",
    "file": "audio/S01_late.wav",
-   "transcript": "[placeholder transcript S01_late]",
+   "transcript": "placeholder utterance for S01_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2075
   },
   {
    "clip_id": "S02_early",
    "speaker_id": "S02",
    "file": "audio/S02_early.wav",
-   "transcript": "[placeholder transcript S02_early]",
+   "transcript": "placeholder utterance for S02_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2150
   },
   {
    "clip_id": "S02_late",
    "speaker_id": "S02",
    "file": "audio/S02_late.wav",
-   "transcript": "[placeholder transcript S02_late]",
+   "transcript": "placeholder utterance for S02_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2150
   },
   {
    "clip_id": "S03_early",
    "speaker_id": "S03",
    "file": "audio/S03_early.wav",
-   "transcript": "[placeholder transcript S03_early]",
+   "transcript": "placeholder utterance for S03_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2225
   },
   {
    "clip_id": "S03_late",
    "speaker_id": "S03",
    "file": "audio/S03_late.wav",
-   "transcript": "[placeholder transcript S03_late]",
+   "transcript": "placeholder utterance for S03_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2225
   },
   {
    "clip_id": "S04_early",
    "speaker_id": "S04",
    "file": "audio/S04_early.wav",
-   "transcript": "[placeholder transcript S04_early]",
+   "transcript": "placeholder utterance for S04_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2300
   },
   {
    "clip_id": "S04_late",
    "speaker_id": "S04",
    "file": "audio/S04_late.wav",
-   "transcript": "[placeholder transcript S04_late]",
+   "transcript": "placeholder utterance for S04_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2300
   },
   {
    "clip_id": "S05_early",
    "speaker_id": "S05",
    "file": "audio/S05_early.wav",
-   "transcript": "[placeholder transcript S05_early]",
+   "transcript": "placeholder utterance for S05_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2375
   },
   {
    "clip_id": "S05_late",
    "speaker_id": "S05",
    "file": "audio/S05_late.wav",
-   "transcript": "[placeholder transcript S05_late]",
+   "transcript": "placeholder utterance for S05_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2375
   },
   {
    "clip_id": "S06_early",
    "speaker_id": "S06",
    "file": "audio/S06_early.wav",
-   "transcript": "[placeholder transcript S06_early]",
+   "transcript": "placeholder utterance for S06_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2450
   },
   {
    "clip_id": "S06_late",
    "speaker_id": "S06",
    "file": "audio/S06_late.wav",
-   "transcript": "[placeholder transcript S06_late]",
+   "transcript": "placeholder utterance for S06_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2450
   },
   {
    "clip_id": "S07_early",
    "speaker_id": "S07",
    "file": "audio/S07_early.wav",
-   "transcript": "[placeholder transcript S07_early]",
+   "transcript": "placeholder utterance for S07_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2525
   },
   {
    "clip_id": "S07_late",
    "speaker_id": "S07",
    "file": "audio/S07_late.wav",
-   "transcript": "[placeholder transcript S07_late]",
+   "transcript": "placeholder utterance for S07_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2525
   },
   {
    "clip_id": "S08_early",
    "speaker_id": "S08",
    "file": "audio/S08_early.wav",
-   "transcript": "[placeholder transcript S08_early]",
+   "transcript": "placeholder utterance for S08_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2600
   },
   {
    "clip_id": "S08_late",
    "speaker_id": "S08",
    "file": "audio/S08_late.wav",
-   "transcript": "[placeholder transcript S08_late]",
+   "transcript": "placeholder utterance for S08_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2600
   },
   {
    "clip_id": "S09_early",
    "speaker_id": "S09",
    "file": "audio/S09_early.wav",
-   "transcript": "[placeholder transcript S09_early]",
+   "transcript": "placeholder utterance for S09_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2675
   },
   {
    "clip_id": "S09_late",
    "speaker_id": "S09",
    "file": "audio/S09_late.wav",
-   "transcript": "[placeholder transcript S09_late]",
+   "transcript": "placeholder utterance for S09_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2675
   },
   {
    "clip_id": "S10_early",
    "speaker_id": "S10",
    "file": "audio/S10_early.wav",
-   "transcript": "[placeholder transcript S10_early]",
+   "transcript": "placeholder utterance for S10_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2750
   },
   {
    "clip_id": "S10_late",
    "speaker_id": "S10",
    "file": "audio/S10_late.wav",
-   "transcript": "[placeholder transcript S10_late]",
+   "transcript": "placeholder utterance for S10_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2750
   },
   {
    "clip_id": "S11_early",
    "speaker_id": "S11",
    "file": "audio/S11_early.wav",
-   "transcript": "[placeholder transcript S11_early]",
+   "transcript": "placeholder utterance for S11_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2825
   },
   {
    "clip_id": "S11_late",
    "speaker_id": "S11",
    "file": "audio/S11_late.wav",
-   "transcript": "[placeholder transcript S11_late]",
+   "transcript": "placeholder utterance for S11_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2825
   },
   {
    "clip_id": "S12_early",
    "speaker_id": "S12",
    "file": "audio/S12_early.wav",
-   "transcript": "[placeholder transcript S12_early]",
+   "transcript": "placeholder utterance for S12_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2900
   },
   {
    "clip_id": "S12_late",
    "speaker_id": "S12",
    "file": "audio/S12_late.wav",
-   "transcript": "[placeholder transcript S12_late]",
+   "transcript": "placeholder utterance for S12_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2900
   },
   {
    "clip_id": "S13_early",
    "speaker_id": "S13",
    "file": "audio/S13_early.wav",
-   "transcript": "[placeholder transcript S13_early]",
+   "transcript": "placeholder utterance for S13_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2975
   },
   {
    "clip_id": "S13_late",
    "speaker_id": "S13",
    "file": "audio/S13_late.wav",
-   "transcript": "[placeholder transcript S13_late]",
+   "transcript": "placeholder utterance for S13_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2975
   },
   {
    "clip_id": "S14_early",
    "speaker_id": "S14",
    "file": "audio/S14_early.wav",
-   "transcript": "[placeholder transcript S14_early]",
+   "transcript": "placeholder utterance for S14_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3050
   },
   {
    "clip_id": "S14_late",
    "speaker_id": "S14",
    "file": "audio/S14_late.wav",
-   "transcript": "[placeholder transcript S14_late]",
+   "transcript": "placeholder utterance for S14_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3050
   },
   {
    "clip_id": "S15_early",
    "speaker_id": "S15",
    "file": "audio/S15_early.wav",
-   "transcript": "[placeholder transcript S15_early]",
+   "transcript": "placeholder utterance for S15_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3125
   },
   {
    "clip_id": "S15_late",
    "speaker_id": "S15",
    "file": "audio/S15_late.wav",
-   "transcript": "[placeholder transcript S15_late]",
+   "transcript": "placeholder utterance for S15_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3125
   },
   {
    "clip_id": "S16_early",
    "speaker_id": "S16",
    "file": "audio/S16_early.wav",
-   "transcript": "[placeholder transcript S16_early]",
+   "transcript": "placeholder utterance for S16_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3200
   },
   {
    "clip_id": "S16_late",
    "speaker_id": "S16",
    "file": "audio/S16_late.wav",
-   "transcript": "[placeholder transcript S16_late]",
+   "transcript": "placeholder utterance for S16_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3200
   },
   {
    "clip_id": "S17_early",
    "speaker_id": "S17",
    "file": "audio/S17_early.wav",
-   "transcript": "[placeholder transcript S17_early]",
+   "transcript": "placeholder utterance for S17_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3275
   },
   {
    "clip_id": "S17_late",
    "speaker_id": "S17",
    "file": "audio/S17_late.wav",
-   "transcript": "[placeholder transcript S17_late]",
+   "transcript": "placeholder utterance for S17_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3275
   },
   {
    "clip_id": "S18_early",
    "speaker_id": "S18",
    "file": "audio/S18_early.wav",
-   "transcript": "[placeholder transcript S18_early]",
+   "transcript": "placeholder utterance for S18_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3350
   },
   {
    "clip_id": "S18_late",
    "speaker_id": "S18",
    "file": "audio/S18_late.wav",
-   "transcript": "[placeholder transcript S18_late]",
+   "transcript": "placeholder utterance for S18_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3350
   },
   {
    "clip_id": "S19_early",
    "speaker_id": "S19",
    "file": "audio/S19_early.wav",
-   "transcript": "[placeholder transcript S19_early]",
+   "transcript": "placeholder utterance for S19_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3425
   },
   {
    "clip_id": "S19_late",
    "speaker_id": "S19",
    "file": "audio/S19_late.wav",
-   "transcript": "[placeholder transcript S19_late]",
+   "transcript": "placeholder utterance for S19_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3425
   },
   {
    "clip_id": "S20_early",
    "speaker_id": "S20",
    "file": "audio/S20_early.wav",
-   "transcript": "[placeholder transcript S20_early]",
+   "transcript": "placeholder utterance for S20_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2000
   },
   {
    "clip_id": "S20_late",
    "speaker_id": "S20",
    "file": "audio/S20_late.wav",
-   "transcript": "[placeholder transcript S20_late]",
+   "transcript": "placeholder utterance for S20_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2000
   },
   {
    "clip_id": "S21_early",
    "speaker_id": "S21",
    "file": "audio/S21_early.wav",
-   "transcript": "[placeholder transcript S21_early]",
+   "transcript": "placeholder utterance for S21_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2075
   },
   {
    "clip_id": "S21_late",
    "speaker_id": "S21",
    "file": "audio/S21_late.wav",
-   "transcript": "[placeholder transcript S21_late]",
+   "transcript": "placeholder utterance for S21_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2075
   },
   {
    "clip_id": "S22_early",
    "speaker_id": "S22",
    "file": "audio/S22_early.wav",
-   "transcript": "[placeholder transcript S22_early]",
+   "transcript": "placeholder utterance for S22_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2150
   },
   {
    "clip_id": "S22_late",
    "speaker_id": "S22",
    "file": "audio/S22_late.wav",
-   "transcript": "[placeholder transcript S22_late]",
+   "transcript": "placeholder utterance for S22_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2150
   },
   {
    "clip_id": "S23_early",
    "speaker_id": "S23",
    "file": "audio/S23_early.wav",
-   "transcript": "[placeholder transcript S23_early]",
+   "transcript": "placeholder utterance for S23_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2225
   },
   {
    "clip_id": "S23_late",
    "speaker_id": "S23",
    "file": "audio/S23_late.wav",
-   "transcript": "[placeholder transcript S23_late]",
+   "transcript": "placeholder utterance for S23_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2225
   },
   {
    "clip_id": "S24_early",
    "speaker_id": "S24",
    "file": "audio/S24_early.wav",
-   "transcript": "[placeholder transcript S24_early]",
+   "transcript": "placeholder utterance for S24_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2300
   },
   {
    "clip_id": "S24_late",
    "speaker_id": "S24",
    "file": "audio/S24_late.wav",
-   "transcript": "[placeholder transcript S24_late]",
+   "transcript": "placeholder utterance for S24_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2300
   },
   {
    "clip_id": "S25_early",
    "speaker_id": "S25",
    "file": "audio/S25_early.wav",
-   "transcript": "[placeholder transcript S25_early]",
+   "transcript": "placeholder utterance for S25_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2375
   },
   {
    "clip_id": "S25_late",
    "speaker_id": "S25",
    "file": "audio/S25_late.wav",
-   "transcript": "[placeholder transcript S25_late]",
+   "transcript": "placeholder utterance for S25_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2375
   },
   {
    "clip_id": "S26_early",
    "speaker_id": "S26",
    "file": "audio/S26_early.wav",
-   "transcript": "[placeholder transcript S26_early]",
+   "transcript": "placeholder utterance for S26_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2450
   },
   {
    "clip_id": "S26_late",
    "speaker_id": "S26",
    "file": "audio/S26_late.wav",
-   "transcript": "[placeholder transcript S26_late]",
+   "transcript": "placeholder utterance for S26_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2450
   },
   {
    "clip_id": "S27_early",
    "speaker_id": "S27",
    "file": "audio/S27_early.wav",
-   "transcript": "[placeholder transcript S27_early]",
+   "transcript": "placeholder utterance for S27_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2525
   },
   {
    "clip_id": "S27_late",
    "speaker_id": "S27",
    "file": "audio/S27_late.wav",
-   "transcript": "[placeholder transcript S27_late]",
+   "transcript": "placeholder utterance for S27_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2525
   },
   {
    "clip_id": "S28_early",
    "speaker_id": "S28",
    "file": "audio/S28_early.wav",
-   "transcript": "[placeholder transcript S28_early]",
+   "transcript": "placeholder utterance for S28_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2600
   },
   {
    "clip_id": "S28_late",
    "speaker_id": "S28",
    "file": "audio/S28_late.wav",
-   "transcript": "[placeholder transcript S28_late]",
+   "transcript": "placeholder utterance for S28_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2600
   },
   {
    "clip_id": "S29_early",
    "speaker_id": "S29",
    "file": "audio/S29_early.wav",
-   "transcript": "[placeholder transcript S29_early]",
+   "transcript": "placeholder utterance for S29_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2675
   },
   {
    "clip_id": "S29_late",
    "speaker_id": "S29",
    "file": "audio/S29_late.wav",
-   "transcript": "[placeholder transcript S29_late]",
+   "transcript": "placeholder utterance for S29_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2675
   },
   {
    "clip_id": "S30_early",
    "speaker_id": "S30",
    "file": "audio/S30_early.wav",
-   "transcript": "[placeholder transcript S30_early]",
+   "transcript": "placeholder utterance for S30_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2750
   },
   {
    "clip_id": "S30_late",
    "speaker_id": "S30",
    "file": "audio/S30_late.wav",
-   "transcript": "[placeholder transcript S30_late]",
+   "transcript": "placeholder utterance for S30_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2750
   },
   {
    "clip_id": "S31_early",
    "speaker_id": "S31",
    "file": "audio/S31_early.wav",
-   "transcript": "[placeholder transcript S31_early]",
+   "transcript": "placeholder utterance for S31_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2825
   },
   {
    "clip_id": "S31_late",
    "speaker_id": "S31",
    "file": "audio/S31_late.wav",
-   "transcript": "[placeholder transcript S31_late]",
+   "transcript": "placeholder utterance for S31_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2825
   },
   {
    "clip_id": "S32_early",
    "speaker_id": "S32",
    "file": "audio/S32_early.wav",
-   "transcript": "[placeholder transcript S32_early]",
+   "transcript": "placeholder utterance for S32_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2900
   },
   {
    "clip_id": "S32_late",
    "speaker_id": "S32",
    "file": "audio/S32_late.wav",
-   "transcript": "[placeholder transcript S32_late]",
+   "transcript": "placeholder utterance for S32_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2900
   },
   {
    "clip_id": "S33_early",
    "speaker_id": "S33",
    "file": "audio/S33_early.wav",
-   "transcript": "[placeholder transcript S33_early]",
+   "transcript": "placeholder utterance for S33_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2975
   },
   {
    "clip_id": "S33_late",
    "speaker_id": "S33",
    "file": "audio/S33_late.wav",
-   "transcript": "[placeholder transcript S33_late]",
+   "transcript": "placeholder utterance for S33_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2975
   },
   {
    "clip_id": "S34_early",
    "speaker_id": "S34",
    "file": "audio/S34_early.wav",
-   "transcript": "[placeholder transcript S34_early]",
+   "transcript": "placeholder utterance for S34_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3050
   },
   {
    "clip_id": "S34_late",
    "speaker_id": "S34",
    "file": "audio/S34_late.wav",
-   "transcript": "[placeholder transcript S34_late]",
+   "transcript": "placeholder utterance for S34_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3050
   },
   {
    "clip_id": "S35_early",
    "speaker_id": "S35",
    "file": "audio/S35_early.wav",
-   "transcript": "[placeholder transcript S35_early]",
+   "transcript": "placeholder utterance for S35_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3125
   },
   {
    "clip_id": "S35_late",
    "speaker_id": "S35",
    "file": "audio/S35_late.wav",
-   "transcript": "[placeholder transcript S35_late]",
+   "transcript": "placeholder utterance for S35_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3125
   },
   {
    "clip_id": "S36_early",
    "speaker_id": "S36",
    "file": "audio/S36_early.wav",
-   "transcript": "[placeholder transcript S36_early]",
+   "transcript": "placeholder utterance for S36_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3200
   },
   {
    "clip_id": "S36_late",
    "speaker_id": "S36",
    "file": "audio/S36_late.wav",
-   "transcript": "[placeholder transcript S36_late]",
+   "transcript": "placeholder utterance for S36_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3200
   },
   {
    "clip_id": "S37_early",
    "speaker_id": "S37",
    "file": "audio/S37_early.wav",
-   "transcript": "[placeholder transcript S37_early]",
+   "transcript": "placeholder utterance for S37_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3275
   },
   {
    "clip_id": "S37_late",
    "speaker_id": "S37",
    "file": "audio/S37_late.wav",
-   "transcript": "[placeholder transcript S37_late]",
+   "transcript": "placeholder utterance for S37_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3275
   },
   {
    "clip_id": "S38_early",
    "speaker_id": "S38",
    "file": "audio/S38_early.wav",
-   "transcript": "[placeholder transcript S38_early]",
+   "transcript": "placeholder utterance for S38_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3350
   },
   {
    "clip_id": "S38_late",
    "speaker_id": "S38",
    "file": "audio/S38_late.wav",
-   "transcript": "[placeholder transcript S38_late]",
+   "transcript": "placeholder utterance for S38_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3350
   },
   {
    "clip_id": "S39_early",
    "speaker_id": "S39",
    "file": "audio/S39_early.wav",
-   "transcript": "[placeholder transcript S39_early]",
+   "transcript": "placeholder utterance for S39_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 3425
   },
   {
    "clip_id": "S39_late",
    "speaker_id": "S39",
    "file": "audio/S39_late.wav",
-   "transcript": "[placeholder transcript S39_late]",
+   "transcript": "placeholder utterance for S39_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 3425
   },
   {
    "clip_id": "S40_early",
    "speaker_id": "S40",
    "file": "audio/S40_early.wav",
-   "transcript": "[placeholder transcript S40_early]",
+   "transcript": "placeholder utterance for S40_early with about ten words in it",
    "practice": false,
    "position": "early",
-   "duration_ms": 500
+   "duration_ms": 2000
   },
   {
    "clip_id": "S40_late",
    "speaker_id": "S40",
    "file": "audio/S40_late.wav",
-   "transcript": "[placeholder transcript S40_late]",
+   "transcript": "placeholder utterance for S40_late with about ten words in it",
    "practice": false,
    "position": "late",
-   "duration_ms": 500
+   "duration_ms": 2000
   },
   {
    "clip_id": "P1_c1",
@@ -727,7 +727,7 @@
    "transcript": "[practice transcript P1_c1]",
    "practice": true,
    "position": "",
-   "duration_ms": 500
+   "duration_ms": 2500
   },
   {
    "clip_id": "P1_c2",
@@ -736,7 +736,7 @@
    "transcript": "[practice transcript P1_c2]",
    "practice": true,
    "position": "",
-   "duration_ms": 500
+   "duration_ms": 2500
   },
   {
    "clip_id": "P2_c1",
@@ -745,7 +745,7 @@
    "transcript": "[practice transcript P2_c1]",
    "practice": true,
    "position": "",
-   "duration_ms": 500
+   "duration_ms": 2500
   },
   {
    "clip_id": "P2_c2",
@@ -754,7 +754,7 @@
    "transcript": "[practice transcript P2_c2]",
    "practice": true,
    "position": "",
-   "duration_ms": 500
+   "duration_ms": 2500
   }
  ]
 }

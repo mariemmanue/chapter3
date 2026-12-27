@@ -33,9 +33,9 @@ function makeRound(clips, used, maxTries = 2000) {
   throw new Error("Could not build a valid round; check speaker counts.");
 }
 
-/* Pairs for one block: `rounds` rounds, no pair repeated within the block,
-   then oriented so each clip plays first as often as second (exactly, when
-   `rounds` is even; off by one when odd). */
+/* Pairs for one block: `rounds` rounds, no pair repeated within the block.
+   Order (which clip plays first) is balanced later, over the whole session,
+   by balanceOrder(). */
 function makeBlockPairs(clips, rounds) {
   const used = new Set();
   let pairs = [];
@@ -44,12 +44,13 @@ function makeBlockPairs(clips, rounds) {
     round.forEach(([a, b]) => used.add(pairKey(a, b)));
     pairs = pairs.concat(round);
   }
-  return shuffle(balanceOrder(pairs));
+  return shuffle(pairs);
 }
 
-/* Orient edges by walking trails through unused edges: every time a walk passes
-   through a clip it enters once (second) and leaves once (first). In a graph where
-   every clip has even degree, this gives each clip equal first/second counts. */
+/* Re-orient pairs (in place, same order) by walking trails through unused
+   edges: every time a walk passes through a clip it enters once (second) and
+   leaves once (first). When every clip appears an even number of times, each
+   clip ends up first exactly as often as second. */
 function balanceOrder(pairs) {
   const adj = {};
   pairs.forEach(([a, b], i) => {
@@ -66,7 +67,7 @@ function balanceOrder(pairs) {
       done[e] = true;
       const [a, b] = pairs[e];
       const [from, to] = a.clip_id === node ? [a, b] : [b, a];
-      out.push([from, to]);
+      out[e] = [from, to];
       node = to.clip_id;
       e = adj[node].find((j) => !done[j]);
     }

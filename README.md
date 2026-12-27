@@ -6,28 +6,30 @@ choose which speaker sounds more STANDARD / COOPERATIVE / RESPECTFUL / PROFESSIO
 (one block per dimension). Raw pair outcomes are saved for Elo / Bradley–Terry fitting offline.
 
 ## How many trials, and why
-The planning notes say "4 blocks, each clip seen 4 times" and "350–360 trials". Those two don't fit together.
-With 80 clips and **pairs**, one "round" (every clip used exactly once) is 40 trials, so 4 blocks with
-each clip seen once per block is only 160 trials. Hitting ~350 needs each clip about twice per block.
+Clips are full sentences / utterances (about 2–5 s), not 500 ms snippets, so the text condition
+has real morphosyntax to read. That makes each trial longer, so the count comes down.
 
-Current setting (`ROUNDS_PER_BLOCK: 2` in `config.js`):
+One "round" uses every clip exactly once: 80 clips (40 speakers × early/late) = 40 pairs.
+
+Current setting (`ROUNDS_PER_BLOCK: 1` in `config.js`):
 
 | | per block | total |
 |---|---|---|
-| real pairs | 80 (2 rounds × 40) | 320 |
+| real pairs | 40 | 160 |
 | attention checks | 2 | 8 |
 | practice | | 4 |
-| **trials** | | **332** |
-| times each clip is judged | 2 | 8 (2 per dimension) |
-| times each clip plays first | 1 | 4 |
+| **trials** | | **172** |
+| times each clip is judged | 1 | 4 (once per dimension) |
 
-Timing: an audio trial is about 3 s (0.4 s fixation + 0.5 s clip + 0.25 s gap + 0.5 s clip + ~1 s to answer),
-so 332 trials take about 17 min of task time, or about 25 min with instructions and the questionnaire. The
-planning estimate of 11 trials/min (<40 min) is conservative for 500 ms clips. `ROUNDS_PER_BLOCK: 3` gives
-492 trials (~25 min of task time) and 12 judgments per clip.
+Timing: an audio trial is about 8 s (0.4 s fixation + ~3 s clip + 0.25 s gap + ~3 s clip + ~1.5 s to answer).
+That's ~23 min of task, ~35 min in all. Text trials show both transcripts for 1.5 s + 0.25 s per word
+(`TEXT_MS_BASE`, `TEXT_MS_PER_WORD`). `ROUNDS_PER_BLOCK: 2` is 332 trials, about 45 min of task: too long.
 
-Estimating Elo / Bradley–Terry well needs many judgments per clip **across** participants.
-Per participant it's 2 per dimension, so the per-clip estimates come from pooling.
+Each participant judges each clip only 4 times, so the per-clip scores (Elo / Bradley–Terry) come from
+pooling across participants. Simulate reliability before fixing N.
+
+Keep the clips roughly matched in duration. Chapter 2's search effect depends on how stop length is
+controlled; equal-length clips remove length by design.
 
 ## Files
 | file | what |
@@ -37,7 +39,7 @@ Per participant it's 2 per dimension, so the per-clip estimates come from poolin
 | `util.js` | pair scheduling (no same-speaker pairs, no repeats in a block, first/second balanced) and Elo |
 | `tools/build_manifest.py` | stimulus CSV → `manifest.json` |
 | `tools/make_placeholder_stimuli.py` | tone placeholders + headphone-check files |
-| `stimuli/placeholder/` | 80 fake clips (40 speakers × early/late) so everything runs now |
+| `stimuli/placeholder/` | 80 fake 2–3.5 s clips (40 speakers × early/late) so everything runs now |
 | `stimuli/check/` | Woods et al. (2017) headphone screen |
 
 ## Run locally
@@ -75,3 +77,7 @@ One row per screen (fixation, playback and "too slow" rows are dropped). Pair ro
 `block, dimension, first_clip, second_clip, first_speaker, second_speaker, response, rt, chose
 (first/second/null on timeout), winner_clip, loser_clip, is_catch, catch_correct, practice`.
 Every row also has `modality, block_order, participant_id, headphone_correct, headphone_pass, exp_version`.
+
+## After changing code
+Bump `EXP_VERSION` in `experiment.js` **and** the `?v=` on the script tags in `index.html`.
+Otherwise browsers can keep a cached old `util.js` next to a new `experiment.js`.

@@ -1,7 +1,7 @@
 """Generate stand-in stimuli so the experiment runs end to end without real clips.
 
 Writes:
-  stimuli/placeholder/audio/*.wav   80 test clips (40 speakers x early/late) + 4 practice clips, 500 ms tones
+  stimuli/placeholder/audio/*.wav   80 test clips (40 speakers x early/late) + 4 practice clips, 2-3.5 s tones (stand-ins for utterances)
   stimuli/placeholder/stimuli.csv   the source table build_manifest.py reads
   stimuli/check/hp_*.wav            Woods et al. (2017) headphone-screening trials
 
@@ -16,7 +16,7 @@ import struct
 import wave
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SR = 44100
+SR = 16000
 
 
 def write_wav(path, left, right=None):
@@ -53,13 +53,13 @@ def placeholder_clips():
         spk = f"S{s:02d}"
         for pos in ("early", "late"):
             clip = f"{spk}_{pos}"
-            write_wav(os.path.join(audio_dir, clip + ".wav"), tone(150 + 10 * s + (5 if pos == "late" else 0), 500))
+            write_wav(os.path.join(audio_dir, clip + ".wav"), tone(150 + 10 * s + (5 if pos == "late" else 0), 2000 + 75 * (s % 20)))
             rows.append(dict(clip_id=clip, speaker_id=spk, file=f"audio/{clip}.wav",
-                             transcript=f"[placeholder transcript {clip}]", practice=0, position=pos))
+                             transcript=f"placeholder utterance for {clip} with about ten words in it", practice=0, position=pos))
     for s in ("P1", "P2"):
         for c in (1, 2):
             clip = f"{s}_c{c}"
-            write_wav(os.path.join(audio_dir, clip + ".wav"), tone(600 + 40 * c, 500))
+            write_wav(os.path.join(audio_dir, clip + ".wav"), tone(600 + 40 * c, 2500))
             rows.append(dict(clip_id=clip, speaker_id=s, file=f"audio/{clip}.wav",
                              transcript=f"[practice transcript {clip}]", practice=1, position=""))
     with open(os.path.join(out_dir, "stimuli.csv"), "w", newline="") as f:

@@ -1,84 +1,84 @@
 clip_id,speaker_id,file,transcript,practice,position
-S01_early,S01,audio/S01_early.wav,[placeholder transcript S01_early],0,early
-S01_late,S01,audio/S01_late.wav,[placeholder transcript S01_late],0,late
-S02_early,S02,audio/S02_early.wav,[placeholder transcript S02_early],0,early
-S02_late,S02,audio/S02_late.wav,[placeholder transcript S02_late],0,late
-S03_early,S03,audio/S03_early.wav,[placeholder transcript S03_early],0,early
-S03_late,S03,audio/S03_late.wav,[placeholder transcript S03_late],0,late
-S04_early,S04,audio/S04_early.wav,[placeholder transcript S04_early],0,early
-S04_late,S04,audio/S04_late.wav,[placeholder transcript S04_late],0,late
-S05_early,S05,audio/S05_early.wav,[placeholder transcript S05_early],0,early
-S05_late,S05,audio/S05_late.wav,[placeholder transcript S05_late],0,late
-S06_early,S06,audio/S06_early.wav,[placeholder transcript S06_early],0,early
-S06_late,S06,audio/S06_late.wav,[placeholder transcript S06_late],0,late
-S07_early,S07,audio/S07_early.wav,[placeholder transcript S07_early],0,early
-S07_late,S07,audio/S07_late.wav,[placeholder transcript S07_late],0,late
-S08_early,S08,audio/S08_early.wav,[placeholder transcript S08_early],0,early
-S08_late,S08,audio/S08_late.wav,[placeholder transcript S08_late],0,late
-S09_early,S09,audio/S09_early.wav,[placeholder transcript S09_early],0,early
-S09_late,S09,audio/S09_late.wav,[placeholder transcript S09_late],0,late
-S10_early,S10,audio/S10_early.wav,[placeholder transcript S10_early],0,early
-S10_late,S10,audio/S10_late.wav,[placeholder transcript S10_late],0,late
-S11_early,S11,audio/S11_early.wav,[placeholder transcript S11_early],0,early
-S11_late,S11,audio/S11_late.wav,[placeholder transcript S11_late],0,late
-S12_early,S12,audio/S12_early.wav,[placeholder transcript S12_early],0,early
-S12_late,S12,audio/S12_late.wav,[placeholder transcript S12_late],0,late
-S13_early,S13,audio/S13_early.wav,[placeholder transcript S13_early],0,early
-S13_late,S13,audio/S13_late.wav,[placeholder transcript S13_late],0,late
-S14_early,S14,audio/S14_early.wav,[placeholder transcript S14_early],0,early
-S14_late,S14,audio/S14_late.wav,[placeholder transcript S14_late],0,late
-S15_early,S15,audio/S15_early.wav,[placeholder transcript S15_early],0,early
-S15_late,S15,audio/S15_late.wav,[placeholder transcript S15_late],0,late
-S16_early,S16,audio/S16_early.wav,[placeholder transcript S16_early],0,early
-S16_late,S16,audio/S16_late.wav,[placeholder transcript S16_late],0,late
-S17_early,S17,audio/S17_early.wav,[placeholder transcript S17_early],0,early
-S17_late,S17,audio/S17_late.wav,[placeholder transcript S17_late],0,late
-S18_early,S18,audio/S18_early.wav,[placeholder transcript S18_early],0,early
-S18_late,S18,audio/S18_late.wav,[placeholder transcript S18_late],0,late
-S19_early,S19,audio/S19_early.wav,[placeholder transcript S19_early],0,early
-S19_late,S19,audio/S19_late.wav,[placeholder transcript S19_late],0,late
-S20_early,S20,audio/S20_early.wav,[placeholder transcript S20_early],0,early
-S20_late,S20,audio/S20_late.wav,[placeholder transcript S20_late],0,late
-S21_early,S21,audio/S21_early.wav,[placeholder transcript S21_early],0,early
-S21_late,S21,audio/S21_late.wav,[placeholder transcript S21_late],0,late
-S22_early,S22,audio/S22_early.wav,[placeholder transcript S22_early],0,early
-S22_late,S22,audio/S22_late.wav,[placeholder transcript S22_late],0,late
-S23_early,S23,audio/S23_early.wav,[placeholder transcript S23_early],0,early
-S23_late,S23,audio/S23_late.wav,[placeholder transcript S23_late],0,late
-S24_early,S24,audio/S24_early.wav,[placeholder transcript S24_early],0,early
-S24_late,S24,audio/S24_late.wav,[placeholder transcript S24_late],0,late
-S25_early,S25,audio/S25_early.wav,[placeholder transcript S25_early],0,early
-S25_late,S25,audio/S25_late.wav,[placeholder transcript S25_late],0,late
-S26_early,S26,audio/S26_early.wav,[placeholder transcript S26_early],0,early
-S26_late,S26,audio/S26_late.wav,[placeholder transcript S26_late],0,late
-S27_early,S27,audio/S27_early.wav,[placeholder transcript S27_early],0,early
-S27_late,S27,audio/S27_late.wav,[placeholder transcript S27_late],0,late
-S28_early,S28,audio/S28_early.wav,[placeholder transcript S28_early],0,early
-S28_late,S28,audio/S28_late.wav,[placeholder transcript S28_late],0,late
-S29_early,S29,audio/S29_early.wav,[placeholder transcript S29_early],0,early
-S29_late,S29,audio/S29_late.wav,[placeholder transcript S29_late],0,late
-S30_early,S30,audio/S30_early.wav,[placeholder transcript S30_early],0,early
-S30_late,S30,audio/S30_late.wav,[placeholder transcript S30_late],0,late
-S31_early,S31,audio/S31_early.wav,[placeholder transcript S31_early],0,early
-S31_late,S31,audio/S31_late.wav,[placeholder transcript S31_late],0,late
-S32_early,S32,audio/S32_early.wav,[placeholder transcript S32_early],0,early
-S32_late,S32,audio/S32_late.wav,[placeholder transcript S32_late],0,late
-S33_early,S33,audio/S33_early.wav,[placeholder transcript S33_early],0,early
-S33_late,S33,audio/S33_late.wav,[placeholder transcript S33_late],0,late
-S34_early,S34,audio/S34_early.wav,[placeholder transcript S34_early],0,early
-S34_late,S34,audio/S34_late.wav,[placeholder transcript S34_late],0,late
-S35_early,S35,audio/S35_early.wav,[placeholder transcript S35_early],0,early
-S35_late,S35,audio/S35_late.wav,[placeholder transcript S35_late],0,late
-S36_early,S36,audio/S36_early.wav,[placeholder transcript S36_early],0,early
-S36_late,S36,audio/S36_late.wav,[placeholder transcript S36_late],0,late
-S37_early,S37,audio/S37_early.wav,[placeholder transcript S37_early],0,early
-S37_late,S37,audio/S37_late.wav,[placeholder transcript S37_late],0,late
-S38_early,S38,audio/S38_early.wav,[placeholder transcript S38_early],0,early
-S38_late,S38,audio/S38_late.wav,[placeholder transcript S38_late],0,late
-S39_early,S39,audio/S39_early.wav,[placeholder transcript S39_early],0,early
-S39_late,S39,audio/S39_late.wav,[placeholder transcript S39_late],0,late
-S40_early,S40,audio/S40_early.wav,[placeholder transcript S40_early],0,early
-S40_late,S40,audio/S40_late.wav,[placeholder transcript S40_late],0,late
+S01_early,S01,audio/S01_early.wav,placeholder utterance for S01_early with about ten words in it,0,early
+S01_late,S01,audio/S01_late.wav,placeholder utterance for S01_late with about ten words in it,0,late
+S02_early,S02,audio/S02_early.wav,placeholder utterance for S02_early with about ten words in it,0,early
+S02_late,S02,audio/S02_late.wav,placeholder utterance for S02_late with about ten words in it,0,late
+S03_early,S03,audio/S03_early.wav,placeholder utterance for S03_early with about ten words in it,0,early
+S03_late,S03,audio/S03_late.wav,placeholder utterance for S03_late with about ten words in it,0,late
+S04_early,S04,audio/S04_early.wav,placeholder utterance for S04_early with about ten words in it,0,early
+S04_late,S04,audio/S04_late.wav,placeholder utterance for S04_late with about ten words in it,0,late
+S05_early,S05,audio/S05_early.wav,placeholder utterance for S05_early with about ten words in it,0,early
+S05_late,S05,audio/S05_late.wav,placeholder utterance for S05_late with about ten words in it,0,late
+S06_early,S06,audio/S06_early.wav,placeholder utterance for S06_early with about ten words in it,0,early
+S06_late,S06,audio/S06_late.wav,placeholder utterance for S06_late with about ten words in it,0,late
+S07_early,S07,audio/S07_early.wav,placeholder utterance for S07_early with about ten words in it,0,early
+S07_late,S07,audio/S07_late.wav,placeholder utterance for S07_late with about ten words in it,0,late
+S08_early,S08,audio/S08_early.wav,placeholder utterance for S08_early with about ten words in it,0,early
+S08_late,S08,audio/S08_late.wav,placeholder utterance for S08_late with about ten words in it,0,late
+S09_early,S09,audio/S09_early.wav,placeholder utterance for S09_early with about ten words in it,0,early
+S09_late,S09,audio/S09_late.wav,placeholder utterance for S09_late with about ten words in it,0,late
+S10_early,S10,audio/S10_early.wav,placeholder utterance for S10_early with about ten words in it,0,early
+S10_late,S10,audio/S10_late.wav,placeholder utterance for S10_late with about ten words in it,0,late
+S11_early,S11,audio/S11_early.wav,placeholder utterance for S11_early with about ten words in it,0,early
+S11_late,S11,audio/S11_late.wav,placeholder utterance for S11_late with about ten words in it,0,late
+S12_early,S12,audio/S12_early.wav,placeholder utterance for S12_early with about ten words in it,0,early
+S12_late,S12,audio/S12_late.wav,placeholder utterance for S12_late with about ten words in it,0,late
+S13_early,S13,audio/S13_early.wav,placeholder utterance for S13_early with about ten words in it,0,early
+S13_late,S13,audio/S13_late.wav,placeholder utterance for S13_late with about ten words in it,0,late
+S14_early,S14,audio/S14_early.wav,placeholder utterance for S14_early with about ten words in it,0,early
+S14_late,S14,audio/S14_late.wav,placeholder utterance for S14_late with about ten words in it,0,late
+S15_early,S15,audio/S15_early.wav,placeholder utterance for S15_early with about ten words in it,0,early
+S15_late,S15,audio/S15_late.wav,placeholder utterance for S15_late with about ten words in it,0,late
+S16_early,S16,audio/S16_early.wav,placeholder utterance for S16_early with about ten words in it,0,early
+S16_late,S16,audio/S16_late.wav,placeholder utterance for S16_late with about ten words in it,0,late
+S17_early,S17,audio/S17_early.wav,placeholder utterance for S17_early with about ten words in it,0,early
+S17_late,S17,audio/S17_late.wav,placeholder utterance for S17_late with about ten words in it,0,late
+S18_early,S18,audio/S18_early.wav,placeholder utterance for S18_early with about ten words in it,0,early
+S18_late,S18,audio/S18_late.wav,placeholder utterance for S18_late with about ten words in it,0,late
+S19_early,S19,audio/S19_early.wav,placeholder utterance for S19_early with about ten words in it,0,early
+S19_late,S19,audio/S19_late.wav,placeholder utterance for S19_late with about ten words in it,0,late
+S20_early,S20,audio/S20_early.wav,placeholder utterance for S20_early with about ten words in it,0,early
+S20_late,S20,audio/S20_late.wav,placeholder utterance for S20_late with about ten words in it,0,late
+S21_early,S21,audio/S21_early.wav,placeholder utterance for S21_early with about ten words in it,0,early
+S21_late,S21,audio/S21_late.wav,placeholder utterance for S21_late with about ten words in it,0,late
+S22_early,S22,audio/S22_early.wav,placeholder utterance for S22_early with about ten words in it,0,early
+S22_late,S22,audio/S22_late.wav,placeholder utterance for S22_late with about ten words in it,0,late
+S23_early,S23,audio/S23_early.wav,placeholder utterance for S23_early with about ten words in it,0,early
+S23_late,S23,audio/S23_late.wav,placeholder utterance for S23_late with about ten words in it,0,late
+S24_early,S24,audio/S24_early.wav,placeholder utterance for S24_early with about ten words in it,0,early
+S24_late,S24,audio/S24_late.wav,placeholder utterance for S24_late with about ten words in it,0,late
+S25_early,S25,audio/S25_early.wav,placeholder utterance for S25_early with about ten words in it,0,early
+S25_late,S25,audio/S25_late.wav,placeholder utterance for S25_late with about ten words in it,0,late
+S26_early,S26,audio/S26_early.wav,placeholder utterance for S26_early with about ten words in it,0,early
+S26_late,S26,audio/S26_late.wav,placeholder utterance for S26_late with about ten words in it,0,late
+S27_early,S27,audio/S27_early.wav,placeholder utterance for S27_early with about ten words in it,0,early
+S27_late,S27,audio/S27_late.wav,placeholder utterance for S27_late with about ten words in it,0,late
+S28_early,S28,audio/S28_early.wav,placeholder utterance for S28_early with about ten words in it,0,early
+S28_late,S28,audio/S28_late.wav,placeholder utterance for S28_late with about ten words in it,0,late
+S29_early,S29,audio/S29_early.wav,placeholder utterance for S29_early with about ten words in it,0,early
+S29_late,S29,audio/S29_late.wav,placeholder utterance for S29_late with about ten words in it,0,late
+S30_early,S30,audio/S30_early.wav,placeholder utterance for S30_early with about ten words in it,0,early
+S30_late,S30,audio/S30_late.wav,placeholder utterance for S30_late with about ten words in it,0,late
+S31_early,S31,audio/S31_early.wav,placeholder utterance for S31_early with about ten words in it,0,early
+S31_late,S31,audio/S31_late.wav,placeholder utterance for S31_late with about ten words in it,0,late
+S32_early,S32,audio/S32_early.wav,placeholder utterance for S32_early with about ten words in it,0,early
+S32_late,S32,audio/S32_late.wav,placeholder utterance for S32_late with about ten words in it,0,late
+S33_early,S33,audio/S33_early.wav,placeholder utterance for S33_early with about ten words in it,0,early
+S33_late,S33,audio/S33_late.wav,placeholder utterance for S33_late with about ten words in it,0,late
+S34_early,S34,audio/S34_early.wav,placeholder utterance for S34_early with about ten words in it,0,early
+S34_late,S34,audio/S34_late.wav,placeholder utterance for S34_late with about ten words in it,0,late
+S35_early,S35,audio/S35_early.wav,placeholder utterance for S35_early with about ten words in it,0,early
+S35_late,S35,audio/S35_late.wav,placeholder utterance for S35_late with about ten words in it,0,late
+S36_early,S36,audio/S36_early.wav,placeholder utterance for S36_early with about ten words in it,0,early
+S36_late,S36,audio/S36_late.wav,placeholder utterance for S36_late with about ten words in it,0,late
+S37_early,S37,audio/S37_early.wav,placeholder utterance for S37_early with about ten words in it,0,early
+S37_late,S37,audio/S37_late.wav,placeholder utterance for S37_late with about ten words in it,0,late
+S38_early,S38,audio/S38_early.wav,placeholder utterance for S38_early with about ten words in it,0,early
+S38_late,S38,audio/S38_late.wav,placeholder utterance for S38_late with about ten words in it,0,late
+S39_early,S39,audio/S39_early.wav,placeholder utterance for S39_early with about ten words in it,0,early
+S39_late,S39,audio/S39_late.wav,placeholder utterance for S39_late with about ten words in it,0,late
+S40_early,S40,audio/S40_early.wav,placeholder utterance for S40_early with about ten words in it,0,early
+S40_late,S40,audio/S40_late.wav,placeholder utterance for S40_late with about ten words in it,0,late
 P1_c1,P1,audio/P1_c1.wav,[practice transcript P1_c1],1,
 P1_c2,P1,audio/P1_c2.wav,[practice transcript P1_c2],1,
 P2_c1,P2,audio/P2_c1.wav,[practice transcript P2_c1],1,

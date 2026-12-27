@@ -5,7 +5,7 @@
      debug=1                  ignore ACCEPTING, show the data table at the end instead of submitting
      simulate=1               run jsPsych's simulator (no audio, no clicks) and print the data
 */
-const EXP_VERSION = "0.1.0";
+const EXP_VERSION = "0.2.0"; // keep in sync with the ?v= in index.html (cache-busting)
 const URLP = new URLSearchParams(window.location.search);
 const DEBUG = URLP.has("debug");
 const SIMULATE = URLP.has("simulate");
@@ -44,9 +44,14 @@ async function main() {
   const dims = shuffle(C.DIMENSIONS);
 
   // ---------- schedule (built up front so it's saved and reproducible) ----------
-  const blocks = dims.map((d) => ({
+  // Balance first/second over the whole session: each clip appears
+  // 4 x ROUNDS_PER_BLOCK times, so it plays first exactly half of them.
+  const rawBlocks = dims.map(() => makeBlockPairs(mainClips, C.ROUNDS_PER_BLOCK));
+  const oriented = balanceOrder(rawBlocks.flat());
+  let k = 0;
+  const blocks = dims.map((d, i) => ({
     dim: d,
-    trials: addCatches(makeBlockPairs(mainClips, C.ROUNDS_PER_BLOCK), C.CATCH_PER_BLOCK, mainClips, [KEY2, KEY1]),
+    trials: addCatches(rawBlocks[i].map(() => oriented[k++]), C.CATCH_PER_BLOCK, mainClips, [KEY2, KEY1]),
   }));
   const practicePool = practiceClips.length >= 2 ? practiceClips : mainClips;
   const practice = [];
@@ -251,7 +256,8 @@ async function main() {
             <div class="card"><span class="slot">2</span><p>${t.second.transcript}</p></div>
           </div>${questionHTML(dim.word, t)}`,
         choices: C.KEYS,
-        trial_duration: C.TEXT_RESPONSE_MS,
+        trial_duration: C.TEXT_MS_BASE + C.TEXT_MS_PER_WORD *
+          (t.first.transcript.split(/\s+/).length + t.second.transcript.split(/\s+/).length),
         data,
         on_finish: score,
       }, tooSlow];
