@@ -34,6 +34,8 @@ Per-clip scores come from pooling across participants. Simulate reliability befo
 Keep the clips roughly matched in duration. Chapter 2's search effect depends on how stop length is
 controlled; equal-length clips remove length by design.
 
+See [DESIGN.md](DESIGN.md) for the research questions and design rationale.
+
 ## Files
 | file | what |
 |---|---|
