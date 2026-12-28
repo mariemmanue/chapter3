@@ -12,7 +12,7 @@ identifiers and stays off GitHub. How to run the experiment is in [README.md](RE
 |---|---|---|---|
 | 1 | Is the dialect difference *audible* in real time? Study 2 measured it by hand from transcripts. | **Standard** block: per-clip standardness score vs the clip's own feature count and the speaker's whole-stop DDM | **3a** |
 | 2 | Words or voice? Transcripts only capture grammar. | **Text vs audio**, same utterance. Audio − text, by clip features; **featureless** utterances isolate voice | **3b** |
-| 3 | Why more searching and less ticketing, with no change in tone? (The contraband hit rate, 20% vs 18%, can't answer this: it doesn't show whether searches of high-dialect men were on weaker grounds.) | **Cooperative / respectful / professional / suspicious / threatening** blocks: are less standard speakers read as less cooperative or more suspect? | **3d** |
+| 3 | Why more searching and less ticketing, with no change in tone? | **Cooperative / respectful / professional / suspicious / threatening** blocks: are less standard speakers read as less cooperative or more suspect? | **3d** |
 | 4 | Officer-specific, or general social perception? | **Outcome block** ("which driver was searched?"), always last: do naive listeners share the association, and do their picks match real outcomes? | **3c** |
 | 5 | Is the judgement there from his first words, and does it move as his speech shifts? (Dialect falls 11% across a stop, about equally in escalated and routine stops.) | **Early vs late** utterance from the same speaker: same voice, different density, so the early–late rating gap isolates dialect from who the speaker is | **3e** |
 | 6 | Length (search OR 1.8–2.5 depending on the length control) | Duration-matched clips, with duration recorded | design |
